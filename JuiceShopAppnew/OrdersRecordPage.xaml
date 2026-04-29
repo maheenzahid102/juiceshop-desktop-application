@@ -1,0 +1,22 @@
+﻿<UserControl x:Class="JuiceShopAppnew.OrdersRecordPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Margin="10">
+
+        <StackPanel>
+
+            <TextBlock Text="📦 Orders Record"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Margin="5"/>
+
+            <DataGrid x:Name="OrdersGrid"
+                      AutoGenerateColumns="True"
+                      Height="400"
+                      Margin="5"/>
+
+        </StackPanel>
+
+    </Grid>
+</UserControl>
